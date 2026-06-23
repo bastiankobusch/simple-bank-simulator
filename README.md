@@ -8,3 +8,6 @@ The user interacts with a menu to perform simple banking actions.
 - Deposit money
 - Withdraw money
 - Simple menu system
+
+## Purpose
+This project was created to practice basic Python skills like variables, loops, conditions, and user input.
